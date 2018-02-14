@@ -5,8 +5,8 @@ The team consists of:
 * Christopher Wood
 * Dylan Alcock
 * Lucas Gauk
-* Thomas Mackay
-* Tyler Strebitsky
+* Thomas MacKay
+* Tyler Strembitsky (strembit)
 
 
 # Reference Documentation
