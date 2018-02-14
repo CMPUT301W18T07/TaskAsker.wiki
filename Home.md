@@ -15,9 +15,9 @@ The team consists of:
 [Doc of Meeting Minutes](https://docs.google.com/document/d/136uTdSuqMzQepP8yvuSV5TpsORIptST01tak53lMfbI/edit?usp=sharing)
 
 Project Part 2
-* Requirements Specification
-* User Interface Mockup and Storyboard
-* Release Planning
+* [Requirements Specification](https://github.com/CMPUT301W18T07/TaskAsker/wiki/Requirements-Specifications)
+* [User Interface Mockup and Storyboard](https://github.com/CMPUT301W18T07/TaskAsker/wiki/User-Interface-Mockup-and-Storyboard)
+* [Release Planning](https://github.com/CMPUT301W18T07/TaskAsker/wiki/Release-Planning)
 * [Glossary and Information Sources](https://github.com/CMPUT301W18T07/TaskAsker/wiki/Glossary-and-Information-Sources)
 
 Project Part 3
