@@ -19,17 +19,71 @@ As a task requester, I want to add a task to my tasks, each denoted with a title
 
 US 01.02.01
 As a task requester, I want to view a list of my tasks, with their titles and statuses.
+##### Use Case 1:  
+|  Category | Description |   
+|---|---|  
+| **Participating Actors** |  |
+| **Goal** |  |
+| **Trigger** |  |
+| **PreCondition** |   |
+| **PostCondition**|  |
+| **Flow** |   |
+| **Exceptions** |   | 
+| **Includes**|  |
+| **Extends** | |
+| **Related Artifacts** | |
+
 
 US 01.03.01
 As a task requester, I want to edit the details for any one of my tasks.
+##### Use Case 1:  
+|  Category | Description |   
+|---|---|  
+| **Participating Actors** |  |
+| **Goal** |  |
+| **Trigger** |  |
+| **PreCondition** |   |
+| **PostCondition**|  |
+| **Flow** |   |
+| **Exceptions** |   | 
+| **Includes**|  |
+| **Extends** | |
+| **Related Artifacts** | |
+
 
 US 01.04.01
 As a task requester, I want to delete a task of mine.
+##### Use Case 1:  
+|  Category | Description |   
+|---|---|  
+| **Participating Actors** |  |
+| **Goal** |  |
+| **Trigger** |  |
+| **PreCondition** |   |
+| **PostCondition**|  |
+| **Flow** |   |
+| **Exceptions** |   | 
+| **Includes**|  |
+| **Extends** | |
+| **Related Artifacts** | |
 
 Task Details
 
 US 02.01.01
 As a task requester or provider, I want to view all the details for a given task, including its title, description, status, and lowest bid so far (if any).
+##### Use Case 1:  
+|  Category | Description |   
+|---|---|  
+| **Participating Actors** |  |
+| **Goal** |  |
+| **Trigger** |  |
+| **PreCondition** |   |
+| **PostCondition**|  |
+| **Flow** |   |
+| **Exceptions** |   | 
+| **Includes**|  |
+| **Extends** | |
+| **Related Artifacts** | |
 
 US 02.02.01
 As a task requester or provider, I want a task to have a status to be one of: requested, bidded, assigned, or done.
