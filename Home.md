@@ -11,6 +11,7 @@ The team consists of:
 # Reference Documentation
 
 # Meeting Minutes
+[Doc of Meeting Minutes](https://docs.google.com/document/d/136uTdSuqMzQepP8yvuSV5TpsORIptST01tak53lMfbI/edit?usp=sharing)
 
 Project Part 2
 * 
