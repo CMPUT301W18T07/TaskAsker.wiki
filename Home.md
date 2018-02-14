@@ -7,13 +7,7 @@ The team consists of:
 * Lucas Gauk
 * Thomas MacKay
 * Tyler Strebitsky
-# Requirements Specification:
---
-# User Interface Mockup and Storyboard:
---
-# Release Planning:
---
-# Glossary and Information Sources:
+
 
 # Reference Documentation
 * [User Story Form](https://github.com/CMPUT301W18T07/TaskAsker/wiki/User-Story-Form)
@@ -21,7 +15,10 @@ The team consists of:
 [Doc of Meeting Minutes](https://docs.google.com/document/d/136uTdSuqMzQepP8yvuSV5TpsORIptST01tak53lMfbI/edit?usp=sharing)
 
 Project Part 2
-* 
+* Requirements Specification
+* User Interface Mockup and Storyboard
+* Release Planning
+* [Glossary and Information Sources](https://github.com/CMPUT301W18T07/TaskAsker/wiki/Glossary-and-Information-Sources)
 
 Project Part 3
 *
