@@ -2,6 +2,20 @@ Task Basics
 
 US 01.01.01
 As a task requester, I want to add a task to my tasks, each denoted with a title, brief description, and initial status: requested.
+##### Use Case 1:  Add Task
+|  Category | Description |   
+|---|---|  
+| **Participating Actors** | Requester |
+| **Goal** | Add a Task  |
+| **Trigger** | Owner has a task to add |
+| **PreCondition** | Requester knows title, description, and initial status  |
+| **PostCondition**| Task is add to a task list. |
+| **Flow** | 1. Requester indicates that they would like to add a task <br> 2. System prompts for title, description, and initial status <br> 3. Requester will enter details of the task <br> 4. System will save details and add task to task list  |
+| **Exceptions** | 3. Requester does not fill out mandatory fields <br> 3.1 System prompts again for details <br> 3.2 Requester enters details <br> 3.3 System saves details <br> 4. System is unable to save <br> 4.1 Task is not stored, and presents error to owner  | 
+| **Includes**| Browse Task List |
+| **Extends** | |
+| **Related Artifacts** | |
+
 
 US 01.02.01
 As a task requester, I want to view a list of my tasks, with their titles and statuses.
