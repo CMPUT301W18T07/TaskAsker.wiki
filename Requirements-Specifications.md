@@ -56,7 +56,7 @@ As a task requester, I want to delete a task of mine.
 ##### Use Case 4: Delete Task  
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** |  |
+| **Participating Actors** | Requester |
 | **Goal** |  |
 | **Trigger** |  |
 | **PreCondition** |   |
@@ -74,7 +74,7 @@ As a task requester or provider, I want to view all the details for a given task
 ##### Use Case 5: View All Details of Task  
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** |  |
+| **Participating Actors** | Requester, Provider |
 | **Goal** |  |
 | **Trigger** |  |
 | **PreCondition** |   |
@@ -90,7 +90,7 @@ As a task requester or provider, I want a task to have a status to be one of: re
 ##### Use Case 6: Task Status as; requested, bidded, assigned, or done  
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** |  |
+| **Participating Actors** | Requester, Provider |
 | **Goal** |  |
 | **Trigger** |  |
 | **PreCondition** |   |
@@ -111,7 +111,7 @@ As a user, I want a profile with a unique username and my contact information.
 ##### Use Case 7:   Unique Profile for User
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** |  |
+| **Participating Actors** | Requester, Provider |
 | **Goal** |  |
 | **Trigger** |  |
 | **PreCondition** |   |
@@ -128,7 +128,7 @@ As a user, I want to edit the contact information in my profile.
 ##### Use Case 8:  Edit Contact Information
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** |  |
+| **Participating Actors** | Requester, Provider |
 | **Goal** |  |
 | **Trigger** |  |
 | **PreCondition** |   |
@@ -145,7 +145,7 @@ As a user, I want to, whenever a username is shown, be able to retrieve and see 
 ##### Use Case 9: Retrieve User Information
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** |  |
+| **Participating Actors** | Requester, Provider |
 | **Goal** |  |
 | **Trigger** |  |
 | **PreCondition** |   |
@@ -164,7 +164,7 @@ As a task provider, I want to specify a set of keywords, and search for all task
 ##### Use Case 10:  Search for Tasks  
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** |  |
+| **Participating Actors** | Provider |
 | **Goal** |  |
 | **Trigger** |  |
 | **PreCondition** |   |
@@ -181,7 +181,7 @@ As a task provider, I want search results to show each task with its task reques
 ##### Use Case 11: Search Results Show Task Requester username, title, status, and lowest bid   
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** |  |
+| **Participating Actors** | Provider |
 | **Goal** |  |
 | **Trigger** |  |
 | **PreCondition** |   |
@@ -200,7 +200,7 @@ As a task provider, I want to make a bid on a given task with status: requested 
 ##### Use Case 12: 
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** |  |
+| **Participating Actors** | Provider |
 | **Goal** |  |
 | **Trigger** |  |
 | **PreCondition** |   |
@@ -217,7 +217,7 @@ As a task provider, I want to view a list of tasks that I have bidded on, each w
 ##### Use Case 13:  
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** |  |
+| **Participating Actors** | Provider, Requester | <!-- Chose to include Requester because we need their information -->
 | **Goal** |  |
 | **Trigger** |  |
 | **PreCondition** |   |
@@ -234,7 +234,7 @@ As a task requester, I want to be notified of a bid on my tasks.
 ##### Use Case 14:  
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** |  |
+| **Participating Actors** | Requester |
 | **Goal** |  |
 | **Trigger** |  |
 | **PreCondition** |   |
@@ -251,7 +251,7 @@ As a task requester, I want to view a list of my tasks with status bidded, each 
 ##### Use Case 15:  
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** |  |
+| **Participating Actors** | Requester |
 | **Goal** |  |
 | **Trigger** |  |
 | **PreCondition** |   |
@@ -285,7 +285,7 @@ As a task requester, I want to accept a bid on one of my tasks, setting its stat
 ##### Use Case 17:  
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** |  |
+| **Participating Actors** | Requester |
 | **Goal** |  |
 | **Trigger** |  |
 | **PreCondition** |   |
@@ -302,7 +302,7 @@ As a task requester, I want to decline a bid on one of my tasks.
 ##### Use Case 18:  
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** |  |
+| **Participating Actors** | Requester |
 | **Goal** |  |
 | **Trigger** |  |
 | **PreCondition** |   |
@@ -321,7 +321,7 @@ As a task provider, I want to view a list of tasks I am assigned, each task with
 ##### Use Case 19:  
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** |  |
+| **Participating Actors** | Provider, Requester | <!-- Included Requester because we need their informtation -->
 | **Goal** |  |
 | **Trigger** |  |
 | **PreCondition** |   |
@@ -338,7 +338,7 @@ As a task requester, I want to view a list of my tasks with status: assigned, ea
 ##### Use Case 20:  
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** |  |
+| **Participating Actors** | Requester, Provider | <!-- Included Provider because we need to know their information -->
 | **Goal** |  |
 | **Trigger** |  |
 | **PreCondition** |   |
@@ -357,7 +357,7 @@ As a task requester, I want to set a task with status: assigned to have status: 
 ##### Use Case 21:  
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** |  |
+| **Participating Actors** | Requester |
 | **Goal** |  |
 | **Trigger** |  |
 | **PreCondition** |   |
@@ -374,7 +374,7 @@ As a task requester, I want to set a task with status: assigned to have status: 
 ##### Use Case 22:  
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** |  |
+| **Participating Actors** | Requester |
 | **Goal** |  |
 | **Trigger** |  |
 | **PreCondition** |   |
@@ -393,7 +393,7 @@ As a task requester, I want to add or edit tasks while off the network, and have
 ##### Use Case 23:  
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** |  |
+| **Participating Actors** | Requester |
 | **Goal** |  |
 | **Trigger** |  |
 | **PreCondition** |   |
@@ -412,7 +412,7 @@ As a task requester, I want to optionally attach one or more photographs as furt
 ##### Use Case 24:  
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** |  |
+| **Participating Actors** | Requester |
 | **Goal** |  |
 | **Trigger** |  |
 | **PreCondition** |   |
@@ -429,7 +429,7 @@ As a task requester or provider, I want to view any attached photograph for a ta
 ##### Use Case 25:  
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** |  |
+| **Participating Actors** | User |
 | **Goal** |  |
 | **Trigger** |  |
 | **PreCondition** |   |
@@ -465,7 +465,7 @@ As a task requester, I want to specify a geo location on a map as further viewab
 ##### Use Case 27:  
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** |  |
+| **Participating Actors** | Requester |
 | **Goal** |  |
 | **Trigger** |  |
 | **PreCondition** |   |
@@ -482,7 +482,7 @@ As a task requester or provider, I want to view any geo location for a task, on 
 ##### Use Case 28:  
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** |  |
+| **Participating Actors** | User |
 | **Goal** |  |
 | **Trigger** |  |
 | **PreCondition** |   |
@@ -499,7 +499,7 @@ As a task provider, I want to see a map of all tasks (that have locations), with
 ##### Use Case 29:  
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** |  |
+| **Participating Actors** | Provider |
 | **Goal** |  |
 | **Trigger** |  |
 | **PreCondition** |   |
