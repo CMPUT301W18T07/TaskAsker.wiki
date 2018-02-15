@@ -275,13 +275,13 @@ As a task requester, I want to view the bids on one of my tasks.
 ##### Use Case 16:  
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** |  |
-| **Goal** |  |
-| **Trigger** |  |
-| **PreCondition** |   |
-| **PostCondition**|  |
-| **Flow** |   |
-| **Exceptions** |   | 
+| **Participating Actors** | Requester |
+| **Goal** | View the bids on a specific task |
+| **Trigger** | Requester Clicks on task |
+| **PreCondition** | Requester has created a task |
+| **PostCondition**| Requester now views his task |
+| **Flow** | 1. Requester clicks on Task <br> 2. System requests list of bids of the task from database <br> 3. System displays bids |
+| **Exceptions** | 2.1 System can't connect to database <br> 3.1 Task has no bids   | 
 | **Includes**|  |
 | **Extends** | |
 | **Related Artifacts** | |
