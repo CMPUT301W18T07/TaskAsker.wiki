@@ -309,13 +309,13 @@ As a task requester, I want to decline a bid on one of my tasks.
 ##### Use Case 18:  
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** | Requester |
-| **Goal** |  |
-| **Trigger** |  |
-| **PreCondition** |   |
-| **PostCondition**|  |
-| **Flow** |   |
-| **Exceptions** |   | 
+| **Participating Actors** | Requester, Provider | <!-- We need Provider to be notified -->
+| **Goal** | Requester declines bid |
+| **Trigger** | Requester declines bid |
+| **PreCondition** | Requester has a task with bids on it |
+| **PostCondition**| Requester has a task with all bids except those that were declined  |
+| **Flow** | 1. Requester clicks on bid <br> 2. Requester declines bid <b> 3. Provider is notified of declined bid <br> 4. Bid is deleted |
+| **Exceptions** | 3.1 System cannot find Provider account | 
 | **Includes**|  |
 | **Extends** | |
 | **Related Artifacts** | |
