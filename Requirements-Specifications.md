@@ -171,12 +171,12 @@ As a task provider, I want to specify a set of keywords, and search for all task
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | Provider |
-| **Goal** | Search task given keywords |
-| **Trigger** | Provider chooses the search option in tasks |
-| **PreCondition** | Owner searches keywords that exist in at least one task  |
-| **PostCondition**| System displays tasks based on the search query |
-| **Flow** | 1. Provider chooses the search option in the task view <br> 2. System prompts provider for keywords <br> 3. Provider enters keywords <br> 4. System searches task description for all keywords |
-| **Exceptions** | 4.1 No tasks were found <br> 4.2 No keyword(s) have a matching Task  | 
+| **Goal** | Find all tasks with descriptions that contains the keyword(s) |
+| **Trigger** | Provider searches for keyword(s) |
+| **PreCondition** | There are pre-existing tasks |
+| **PostCondition**| Provider has a list of tasks matching their keyword(s) |
+| **Flow** | 1. Provider clicks on search button <br> 2. System prompts provider to enter keyword(s)<br> 3. Provider enters keywords<br> 4. System shows tasks with matching keyword(s) |
+| **Exceptions** | 4.1 System fails to return tasks <br> 4.2 Their are no Tasks that match the keyword(s)| 
 | **Includes**| |
 | **Extends** | |
 | **Related Artifacts** | |
