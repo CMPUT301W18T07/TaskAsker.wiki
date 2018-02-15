@@ -22,9 +22,9 @@ As a task requester, I want to view a list of my tasks, with their titles and st
 ##### Use Case 2: View List of Tasks  
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** |  |
-| **Goal** |  |
-| **Trigger** |  |
+| **Participating Actors** | Requestor |
+| **Goal** | View a list of my tasks |
+| **Trigger** | Requester has tasks |
 | **PreCondition** |   |
 | **PostCondition**|  |
 | **Flow** |   |
@@ -161,7 +161,7 @@ Searching
 
 US 04.01.01
 As a task provider, I want to specify a set of keywords, and search for all tasks, with status: requested or bidded, whose description contains all the keywords.
-##### Use Case 1:  
+##### Use Case 10:  Search for Tasks  
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** |  |
@@ -178,7 +178,7 @@ As a task provider, I want to specify a set of keywords, and search for all task
 
 US 04.02.01
 As a task provider, I want search results to show each task with its task requester username, title, status, lowest bid so far (if any).
-##### Use Case 1:  
+##### Use Case 11: Search Results Show Task Requester username, title, status, and lowest bid   
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** |  |
@@ -197,7 +197,7 @@ Task Bidding
 
 US 05.01.01
 As a task provider, I want to make a bid on a given task with status: requested or bidded, using a monetary amount.
-##### Use Case 1:  
+##### Use Case 12: 
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** |  |
@@ -214,7 +214,7 @@ As a task provider, I want to make a bid on a given task with status: requested 
 
 US 05.02.01 (revised 2018-02-14)
 As a task provider, I want to view a list of tasks that I have bidded on, each with its task requester username, title, status, lowest bid so far, and my bid.
-##### Use Case 1:  
+##### Use Case 13:  
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** |  |
@@ -231,7 +231,7 @@ As a task provider, I want to view a list of tasks that I have bidded on, each w
 
 US 05.03.01
 As a task requester, I want to be notified of a bid on my tasks.
-##### Use Case 1:  
+##### Use Case 14:  
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** |  |
@@ -248,7 +248,7 @@ As a task requester, I want to be notified of a bid on my tasks.
 
 US 05.04.01
 As a task requester, I want to view a list of my tasks with status bidded, each having one or more bids.
-##### Use Case 1:  
+##### Use Case 15:  
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** |  |
@@ -265,7 +265,7 @@ As a task requester, I want to view a list of my tasks with status bidded, each 
 
 US 05.05.01
 As a task requester, I want to view the bids on one of my tasks.
-##### Use Case 1:  
+##### Use Case 16:  
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** |  |
@@ -282,7 +282,7 @@ As a task requester, I want to view the bids on one of my tasks.
 
 US 05.06.01
 As a task requester, I want to accept a bid on one of my tasks, setting its status to assigned, and clearing any other bids on that task.
-##### Use Case 1:  
+##### Use Case 17:  
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** |  |
@@ -299,7 +299,7 @@ As a task requester, I want to accept a bid on one of my tasks, setting its stat
 
 US 05.07.01
 As a task requester, I want to decline a bid on one of my tasks.
-##### Use Case 1:  
+##### Use Case 18:  
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** |  |
@@ -318,7 +318,7 @@ Task Assigned
 
 US 06.01.01
 As a task provider, I want to view a list of tasks I am assigned, each task with its task requester username, title, status, and my accepted bid.
-##### Use Case 1:  
+##### Use Case 19:  
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** |  |
@@ -335,7 +335,7 @@ As a task provider, I want to view a list of tasks I am assigned, each task with
 
 US 06.02.01
 As a task requester, I want to view a list of my tasks with status: assigned, each task with its task provider username, title, status, and accepted bid.
-##### Use Case 1:  
+##### Use Case 20:  
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** |  |
@@ -354,7 +354,7 @@ Task Done
 
 US 07.01.01
 As a task requester, I want to set a task with status: assigned to have status: done, when it is completed.
-##### Use Case 1:  
+##### Use Case 21:  
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** |  |
@@ -371,7 +371,7 @@ As a task requester, I want to set a task with status: assigned to have status: 
 
 US 07.02.01
 As a task requester, I want to set a task with status: assigned to have status: requested, when it is not completed.
-##### Use Case 1:  
+##### Use Case 22:  
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** |  |
@@ -390,7 +390,7 @@ Offline behavior
 
 US 08.01.01
 As a task requester, I want to add or edit tasks while off the network, and have these changes synchronized once I regain connectivity.
-##### Use Case 1:  
+##### Use Case 23:  
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** |  |
@@ -409,7 +409,7 @@ Photographs
 
 US 09.01.01
 As a task requester, I want to optionally attach one or more photographs as further viewable details to a task of mine.
-##### Use Case 1:  
+##### Use Case 24:  
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** |  |
@@ -426,7 +426,7 @@ As a task requester, I want to optionally attach one or more photographs as furt
 
 US 09.02.01
 As a task requester or provider, I want to view any attached photograph for a task.
-##### Use Case 1:  
+##### Use Case 25:  
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** |  |
@@ -443,7 +443,7 @@ As a task requester or provider, I want to view any attached photograph for a ta
 
 US 09.03.01
 As a sys admin, I want each photograph to be under 65536 bytes in size.
-##### Use Case 1:  
+##### Use Case 26:  
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** |  |
@@ -462,7 +462,7 @@ Geolocation and Maps
 
 US 10.01.01
 As a task requester, I want to specify a geo location on a map as further viewable details to a task of mine.
-##### Use Case 1:  
+##### Use Case 27:  
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** |  |
@@ -479,7 +479,7 @@ As a task requester, I want to specify a geo location on a map as further viewab
 
 US 10.02.01
 As a task requester or provider, I want to view any geo location for a task, on a map.
-##### Use Case 1:  
+##### Use Case 28:  
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** |  |
@@ -496,7 +496,7 @@ As a task requester or provider, I want to view any geo location for a task, on 
 
 US 10.03.01
 As a task provider, I want to see a map of all tasks (that have locations), with status: requested or bidded, that are within 5 km of my current location.
-##### Use Case 1:  
+##### Use Case 29:  
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** |  |
