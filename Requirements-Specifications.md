@@ -111,7 +111,7 @@ As a user, I want a profile with a unique username and my contact information.
 ##### Use Case 7:   Unique Profile for User
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** | user |
+| **Participating Actors** | User |
 | **Goal** |  |
 | **Trigger** |  |
 | **PreCondition** |   |
