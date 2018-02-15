@@ -474,34 +474,34 @@ As a sys admin, I want each photograph to be under 65536 bytes in size.
 ---
 US 10.01.01
 As a task requester, I want to specify a geo location on a map as further viewable details to a task of mine.
-##### Use Case 27:  
+##### Use Case 27:  Add geo location to task
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | Requester |
-| **Goal** |  |
-| **Trigger** |  |
-| **PreCondition** |   |
-| **PostCondition**|  |
-| **Flow** |   |
-| **Exceptions** |   | 
-| **Includes**|  |
+| **Goal** | Specify geo location for more details on task |
+| **Trigger** | Requester creates a task |
+| **PreCondition** | User wants to create a task with geo location in details |
+| **PostCondition**| New task has geo location assigned to it |
+| **Flow** | 1. Requester sets task details with geo location <br> 2. System creates task  |
+| **Exceptions** | 2.1 System recognizes invalid geo location <br> 2.2 Prompts provider to re-enter details  | 
+| **Includes**| Add task |
 | **Extends** | |
 | **Related Artifacts** | |
 
 ---
 US 10.02.01
 As a task requester or provider, I want to view any geo location for a task, on a map.
-##### Use Case 28:  
+##### Use Case 28:  View geo location of task
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | User |
-| **Goal** |  |
-| **Trigger** |  |
-| **PreCondition** |   |
-| **PostCondition**|  |
-| **Flow** |   |
-| **Exceptions** |   | 
-| **Includes**|  |
+| **Goal** | Display tasks geo location on a map |
+| **Trigger** | User chooses to view geo location of task |
+| **PreCondition** | Task has a valid geo location |
+| **PostCondition**| Map is displayed with task geo location |
+| **Flow** | 1. User chooses to view task geo location details <br> 2. System displays map with geo location |
+| **Exceptions** | 2.1 System cannot get task geo location <br> 2.2 System displays error message | 
+| **Includes**| View all details of task |
 | **Extends** | |
 | **Related Artifacts** | |
 
@@ -512,12 +512,12 @@ As a task provider, I want to see a map of all tasks (that have locations), with
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | Provider |
-| **Goal** |  |
-| **Trigger** |  |
-| **PreCondition** |   |
-| **PostCondition**|  |
-| **Flow** |   |
-| **Exceptions** |   | 
+| **Goal** | Provider wants to find tasks within 5km of current location |
+| **Trigger** | Provider searches for tasks with a certain distance |
+| **PreCondition** | Tasks have geo location |
+| **PostCondition**| Map of tasks is displayed for provider |
+| **Flow** | 1. Provider indicates they want tasks within a certain distance <br> 2. System displays map with tasks withing the distance  |
+| **Exceptions** | 2.1 System cannot get providers location <br> 2.2 Display message saying their location cannot be found | 
 | **Includes**|  |
-| **Extends** | |
+| **Extends** | Search for tasks |
 | **Related Artifacts** | |
