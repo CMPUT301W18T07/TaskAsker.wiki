@@ -330,12 +330,12 @@ As a task provider, I want to view a list of tasks I am assigned, each task with
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | Provider, Requester | <!-- Included Requester because we need their informtation -->
-| **Goal** |  |
-| **Trigger** |  |
-| **PreCondition** |   |
-| **PostCondition**|  |
-| **Flow** |   |
-| **Exceptions** |   | 
+| **Goal** | View a list of tasks with requesters username, task title, status, and accepted bids |
+| **Trigger** | Provider requests assigned tasks |
+| **PreCondition** | Provider has been assigned a task |
+| **PostCondition**| Provider views a list of tasks they've been assigned |
+| **Flow** | 1. Provider requests task that they have been assigned <br> 2. System request those tasks from database <br> 3. System displays list of tasks |
+| **Exceptions** | 2.1 System can't connect to database <br> 3.1 There are no tasks to display | 
 | **Includes**|  |
 | **Extends** | |
 | **Related Artifacts** | |
