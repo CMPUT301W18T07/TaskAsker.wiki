@@ -151,7 +151,7 @@ As a user, I want to, whenever a username is shown, be able to retrieve and see 
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | User |
-| **Goal** | Retrieve usernames contact informaation |
+| **Goal** | Retrieve usernames contact information |
 | **Trigger** | User selects a username |
 | **PreCondition** | Username is displayed and has account |
 | **PostCondition**| On success, system retrieves usernames contact information |
@@ -171,12 +171,12 @@ As a task provider, I want to specify a set of keywords, and search for all task
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | Provider |
-| **Goal** |  |
-| **Trigger** |  |
-| **PreCondition** |   |
-| **PostCondition**|  |
-| **Flow** |   |
-| **Exceptions** |   | 
+| **Goal** | Find all tasks with descriptions that contains the keyword(s) |
+| **Trigger** | Provider searches for keyword(s) |
+| **PreCondition** | There are pre-existing tasks |
+| **PostCondition**| Provider has a list of tasks matching their keyword(s) |
+| **Flow** | 1. Provider clicks on search button <br> 2. System prompts provider to enter keyword(s)<br> 3. Provider enters keywords<br> 4. System shows tasks with matching keyword(s) |
+| **Exceptions** | 4.1 System fails to return tasks <br> 4.2 Their are no Tasks that match the keyword(s)| 
 | **Includes**|  |
 | **Extends** | |
 | **Related Artifacts** | |
