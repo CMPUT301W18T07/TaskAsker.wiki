@@ -1,5 +1,5 @@
 ### Task Basics
-
+---
 US 01.01.01
 As a task requester, I want to add a task to my tasks, each denoted with a title, brief description, and initial status: requested.
 ##### Use Case 1:  Add Task
@@ -16,7 +16,7 @@ As a task requester, I want to add a task to my tasks, each denoted with a title
 | **Extends** | |
 | **Related Artifacts** | |
 
-
+---
 US 01.02.01
 As a task requester, I want to view a list of my tasks, with their titles and statuses.
 ##### Use Case 2: View List of Tasks  
@@ -27,15 +27,13 @@ As a task requester, I want to view a list of my tasks, with their titles and st
 | **Trigger** | Requester has tasks they want to view |
 | **PreCondition** |  Requester has tasks |
 | **PostCondition**| On success, task list is displayed for the requester |
-| **Flow** | 1. Requester Opens app 
-2. Requester requests information from system 
-3. System requests information from external database 
-4. System displays list of tasks  |
+| **Flow** | 1. Requester Opens app <br> 2. Requester requests information from system <br> 3. System requests information from external database <br> 4. System displays list of tasks  |
 | **Exceptions** | 4.1 If Requester has no tasks, nothing is displayed | 
 | **Includes**|  |
 | **Extends** | |
 | **Related Artifacts** | |
 
+---
 US 01.03.01
 As a task requester, I want to edit the details for any one of my tasks.
 ##### Use Case 3: Edit Details of Task  
@@ -46,19 +44,13 @@ As a task requester, I want to edit the details for any one of my tasks.
 | **Trigger** | Requester wants to edit task information |
 | **PreCondition** | Requester has at least one task  |
 | **PostCondition**| Task details are updated |
-| **Flow** | 1. Requester selects an task to edit 
-2. System prompts Requester to edit existing task 
-3. Requester inputs new information 
-4. System edits and displays new task info  |
-| **Exceptions** | 2.1 Requester cancels edit
-2.2 System closes prompt and does not edit task 
-4.1 System fails to save new task 
-4.2 System restores previous task  | 
-| **Includes**|  |
+| **Flow** | 1. Requester selects an task to edit <br> 2. System prompts Requester to edit existing task <br> 3. Requester inputs new information <br> 4. System edits and displays new task info  |
+| **Exceptions** | 2.1 Requester cancels edit <br> 2.2 System closes prompt and does not edit task <br> 4.1 System fails to save new task <br> 4.2 System restores previous task  | 
+| **Includes**| |
 | **Extends** | |
 | **Related Artifacts** | |
 
-
+---
 US 01.04.01
 As a task requester, I want to delete a task of mine.
 ##### Use Case 4: Delete Task  
@@ -69,107 +61,110 @@ As a task requester, I want to delete a task of mine.
 | **Trigger** | Requester chooses to delete task |
 | **PreCondition** | Requester has a task to delete  |
 | **PostCondition**| On success, task is removed |
-| **Flow** | 1. Requester chooses delete option on task 
-2. System asks Requester to confirm 
-3. Requester confirms or cancels 
-4. System deletes task  |
+| **Flow** | 1. Requester chooses delete option on task <br> 2. System asks Requester to confirm <br> 3. Requester confirms or cancels <br> 4. System deletes task  |
 | **Exceptions** | 4.1 System fails to delete task  | 
-| **Includes**|  |
+| **Includes**| |
 | **Extends** | |
 | **Related Artifacts** | |
 
-Task Details
+---
+### Task Details
 
+---
 US 02.01.01
 As a task requester or provider, I want to view all the details for a given task, including its title, description, status, and lowest bid so far (if any).
 ##### Use Case 5: View All Details of Task  
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | User |
-| **Goal** |  |
-| **Trigger** |  |
-| **PreCondition** |   |
-| **PostCondition**|  |
-| **Flow** |   |
-| **Exceptions** |   | 
+| **Goal** | View Details of a task |
+| **Trigger** | User chooses to view details of task |
+| **PreCondition** | List of tasks available for user |
+| **PostCondition**| On success, details of a task given to the user |
+| **Flow** | 1. User selects task from list <br> 2. System get details of task <br> 3. System displays details of task  |
+| **Exceptions** | 2.1 Database fails to retrieve details <br> 2.2 Details are not displayed | 
 | **Includes**|  |
 | **Extends** | |
 | **Related Artifacts** | |
 
+---
 US 02.02.01
 As a task requester or provider, I want a task to have a status to be one of: requested, bidded, assigned, or done.
 ##### Use Case 6: Task Status as; requested, bidded, assigned, or done  
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | User |
-| **Goal** |  |
-| **Trigger** |  |
-| **PreCondition** |   |
-| **PostCondition**|  |
-| **Flow** |   |
-| **Exceptions** |   | 
-| **Includes**|  |
+| **Goal** | Have task status as requested, bidded, assigned, or done |
+| **Trigger** | There is a task |
+| **PreCondition** | There is a task  |
+| **PostCondition**| On success, the task status is either requested, bidded, assigned, or done |
+| **Flow** | 1.User selects to insert a task <br> 2. System prompts for details <br> 3. User enters details <br> 4. System inserts task into list |
+| **Exceptions** | 3.1 User does not set the status <br> 3.2 User does not set the status to either requested, bidded, assigned, or done <br> 4.1 System fails to save item  | 
+| **Includes**| Add tasks |
 | **Extends** | |
 | **Related Artifacts** | |
 
 
 Bidded means at least one provider bidded on the task.
 
-User Profile
+---
+### User Profile
 
+---
 US 03.01.01
 As a user, I want a profile with a unique username and my contact information.
 ##### Use Case 7:   Unique Profile for User
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | User |
-| **Goal** |  |
-| **Trigger** |  |
-| **PreCondition** |   |
-| **PostCondition**|  |
-| **Flow** |   |
-| **Exceptions** |   | 
+| **Goal** | Profile has unique username and contact information |
+| **Trigger** | User creates an account |
+| **PreCondition** | User has an account |
+| **PostCondition**| User has a unique username and profile including contact information |
+| **Flow** | 1. User selects create account <br> 2. System displays create account page <br> 3. User enters information <br> 4. System creates users account |
+| **Exceptions** | 3.1 User enters invalid information <br> 3.2 System asks user to re-enter information  | 
 | **Includes**|  |
 | **Extends** | |
 | **Related Artifacts** | |
 
-
+---
 US 03.02.01
 As a user, I want to edit the contact information in my profile.
 ##### Use Case 8:  Edit Contact Information
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | User |
-| **Goal** |  |
-| **Trigger** |  |
-| **PreCondition** |   |
-| **PostCondition**|  |
-| **Flow** |   |
-| **Exceptions** |   | 
+| **Goal** | Edit contact information in profile |
+| **Trigger** | User chooses to edit profile |
+| **PreCondition** | User has an account |
+| **PostCondition**| On success, contact information in profile is updated |
+| **Flow** | 1. User selects to update profile <br> 2. System prompts user to edit profile information <br> 3. User inputs new contact information <br> 4. System updates and displays new profile contact information  |
+| **Exceptions** | 2.1 User cancels edit <br> 2.2 System closes and does not edit data <br> 4.1 System fails to save new data | 
 | **Includes**|  |
 | **Extends** | |
 | **Related Artifacts** | |
 
-
+---
 US 03.03.01
 As a user, I want to, whenever a username is shown, be able to retrieve and see its corresponding contact information.
 ##### Use Case 9: Retrieve User Information
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | User |
-| **Goal** |  |
-| **Trigger** |  |
-| **PreCondition** |   |
-| **PostCondition**|  |
-| **Flow** |   |
-| **Exceptions** |   | 
+| **Goal** | Retrieve usernames contact informaation |
+| **Trigger** | User selects a username |
+| **PreCondition** | Username is displayed and has account |
+| **PostCondition**| On success, system retrieves usernames contact information |
+| **Flow** |  1.User clicks on username <br> 2. System shows usernames contact information |
+| **Exceptions** | 1.1 Username does not exist  | 
 | **Includes**|  |
 | **Extends** | |
 | **Related Artifacts** | |
 
+---
+### Searching
 
-Searching
-
+---
 US 04.01.01
 As a task provider, I want to specify a set of keywords, and search for all tasks, with status: requested or bidded, whose description contains all the keywords.
 ##### Use Case 10:  Search for Tasks  
@@ -186,7 +181,7 @@ As a task provider, I want to specify a set of keywords, and search for all task
 | **Extends** | |
 | **Related Artifacts** | |
 
-
+---
 US 04.02.01
 As a task provider, I want search results to show each task with its task requester username, title, status, lowest bid so far (if any).
 ##### Use Case 11: Search Results Show Task Requester username, title, status, and lowest bid   
@@ -203,9 +198,10 @@ As a task provider, I want search results to show each task with its task reques
 | **Extends** | |
 | **Related Artifacts** | |
 
+---
+### Task Bidding
 
-Task Bidding
-
+---
 US 05.01.01
 As a task provider, I want to make a bid on a given task with status: requested or bidded, using a monetary amount.
 ##### Use Case 12: 
@@ -222,7 +218,7 @@ As a task provider, I want to make a bid on a given task with status: requested 
 | **Extends** | |
 | **Related Artifacts** | |
 
-
+---
 US 05.02.01 (revised 2018-02-14)
 As a task provider, I want to view a list of tasks that I have bidded on, each with its task requester username, title, status, lowest bid so far, and my bid.
 ##### Use Case 13:  
@@ -239,7 +235,7 @@ As a task provider, I want to view a list of tasks that I have bidded on, each w
 | **Extends** | |
 | **Related Artifacts** | |
 
-
+---
 US 05.03.01
 As a task requester, I want to be notified of a bid on my tasks.
 ##### Use Case 14:  
@@ -256,7 +252,7 @@ As a task requester, I want to be notified of a bid on my tasks.
 | **Extends** | |
 | **Related Artifacts** | |
 
-
+---
 US 05.04.01
 As a task requester, I want to view a list of my tasks with status bidded, each having one or more bids.
 ##### Use Case 15:  
@@ -273,7 +269,7 @@ As a task requester, I want to view a list of my tasks with status bidded, each 
 | **Extends** | |
 | **Related Artifacts** | |
 
-
+---
 US 05.05.01
 As a task requester, I want to view the bids on one of my tasks.
 ##### Use Case 16:  
@@ -290,7 +286,7 @@ As a task requester, I want to view the bids on one of my tasks.
 | **Extends** | |
 | **Related Artifacts** | |
 
-
+---
 US 05.06.01
 As a task requester, I want to accept a bid on one of my tasks, setting its status to assigned, and clearing any other bids on that task.
 ##### Use Case 17:  
@@ -307,7 +303,7 @@ As a task requester, I want to accept a bid on one of my tasks, setting its stat
 | **Extends** | |
 | **Related Artifacts** | |
 
-
+---
 US 05.07.01
 As a task requester, I want to decline a bid on one of my tasks.
 ##### Use Case 18:  
@@ -324,9 +320,10 @@ As a task requester, I want to decline a bid on one of my tasks.
 | **Extends** | |
 | **Related Artifacts** | |
 
+---
+### Task Assigned
 
-Task Assigned
-
+---
 US 06.01.01
 As a task provider, I want to view a list of tasks I am assigned, each task with its task requester username, title, status, and my accepted bid.
 ##### Use Case 19:  
@@ -343,7 +340,7 @@ As a task provider, I want to view a list of tasks I am assigned, each task with
 | **Extends** | |
 | **Related Artifacts** | |
 
-
+---
 US 06.02.01
 As a task requester, I want to view a list of my tasks with status: assigned, each task with its task provider username, title, status, and accepted bid.
 ##### Use Case 20:  
@@ -360,9 +357,10 @@ As a task requester, I want to view a list of my tasks with status: assigned, ea
 | **Extends** | |
 | **Related Artifacts** | |
 
+---
+### Task Done
 
-Task Done
-
+---
 US 07.01.01
 As a task requester, I want to set a task with status: assigned to have status: done, when it is completed.
 ##### Use Case 21:  
@@ -379,7 +377,7 @@ As a task requester, I want to set a task with status: assigned to have status: 
 | **Extends** | |
 | **Related Artifacts** | |
 
-
+---
 US 07.02.01
 As a task requester, I want to set a task with status: assigned to have status: requested, when it is not completed.
 ##### Use Case 22:  
@@ -396,9 +394,10 @@ As a task requester, I want to set a task with status: assigned to have status: 
 | **Extends** | |
 | **Related Artifacts** | |
 
+---
+### Offline behavior
 
-Offline behavior
-
+---
 US 08.01.01
 As a task requester, I want to add or edit tasks while off the network, and have these changes synchronized once I regain connectivity.
 ##### Use Case 23:  
@@ -415,9 +414,10 @@ As a task requester, I want to add or edit tasks while off the network, and have
 | **Extends** | |
 | **Related Artifacts** | |
 
+---
+### Photographs
 
-Photographs
-
+---
 US 09.01.01
 As a task requester, I want to optionally attach one or more photographs as further viewable details to a task of mine.
 ##### Use Case 24:  
@@ -434,7 +434,7 @@ As a task requester, I want to optionally attach one or more photographs as furt
 | **Extends** | |
 | **Related Artifacts** | |
 
-
+---
 US 09.02.01
 As a task requester or provider, I want to view any attached photograph for a task.
 ##### Use Case 25:  
@@ -451,7 +451,7 @@ As a task requester or provider, I want to view any attached photograph for a ta
 | **Extends** | |
 | **Related Artifacts** | |
 
-
+---
 US 09.03.01
 As a sys admin, I want each photograph to be under 65536 bytes in size.
 ##### Use Case 26:  
@@ -468,9 +468,10 @@ As a sys admin, I want each photograph to be under 65536 bytes in size.
 | **Extends** | |
 | **Related Artifacts** | |
 
+---
+### Geolocation and Maps
 
-Geolocation and Maps
-
+---
 US 10.01.01
 As a task requester, I want to specify a geo location on a map as further viewable details to a task of mine.
 ##### Use Case 27:  
@@ -487,7 +488,7 @@ As a task requester, I want to specify a geo location on a map as further viewab
 | **Extends** | |
 | **Related Artifacts** | |
 
-
+---
 US 10.02.01
 As a task requester or provider, I want to view any geo location for a task, on a map.
 ##### Use Case 28:  
@@ -504,7 +505,7 @@ As a task requester or provider, I want to view any geo location for a task, on 
 | **Extends** | |
 | **Related Artifacts** | |
 
-
+---
 US 10.03.01
 As a task provider, I want to see a map of all tasks (that have locations), with status: requested or bidded, that are within 5 km of my current location.
 ##### Use Case 29:  
