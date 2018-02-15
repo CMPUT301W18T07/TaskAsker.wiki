@@ -1,10 +1,10 @@
 Welcome to the TaskAsker wiki!
 
 The team consists of:
-* Brandan Bartok
-* Christopher Wood
+* Brendan Bartok (bbartok)
+* Christopher Wood (cmwood)
 * Dylan Alcock (alcock)
-* Lucas Gauk
+* Lucas Gauk (gauk)
 * Thomas Mackay (tsmackay)
 * Tyler Strembitsky (strembit)
 
