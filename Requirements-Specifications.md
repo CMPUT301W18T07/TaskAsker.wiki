@@ -39,7 +39,7 @@ As a task requester, I want to edit the details for any one of my tasks.
 ##### Use Case 3: Edit Details of Task  
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** |  |
+| **Participating Actors** | Requester |
 | **Goal** |  |
 | **Trigger** |  |
 | **PreCondition** |   |
