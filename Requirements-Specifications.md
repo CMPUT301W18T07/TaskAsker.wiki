@@ -225,12 +225,12 @@ As a task provider, I want to view a list of tasks that I have bidded on, each w
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | Provider, Requester | <!-- Chose to include Requester because we need their information -->
-| **Goal** |  |
-| **Trigger** |  |
-| **PreCondition** |   |
-| **PostCondition**|  |
-| **Flow** |   |
-| **Exceptions** |   | 
+| **Goal** | Provider views list of tasks they have bid on, and the appropriate information related to it. |
+| **Trigger** | Provider requests to view tasks |
+| **PreCondition** | Provider has bid on a task |
+| **PostCondition**| Provider has a list view of tasks |
+| **Flow** | 1. Provider requests to view tasks <br> 2. System request to database to view task information <br> 3. System displays list of tasks |
+| **Exceptions** | 1.1 Provider has not bid on task. <br> 2.1 System cannot connect to database. <br> 3.1 There are no tasks to display. | 
 | **Includes**|  |
 | **Extends** | |
 | **Related Artifacts** | |
