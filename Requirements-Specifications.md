@@ -171,13 +171,13 @@ As a task provider, I want to specify a set of keywords, and search for all task
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | Provider |
-| **Goal** | Find all tasks with descriptions that contains the keyword(s) |
-| **Trigger** | Provider searches for keyword(s) |
-| **PreCondition** | There are pre-existing tasks |
-| **PostCondition**| Provider has a list of tasks matching their keyword(s) |
-| **Flow** | 1. Provider clicks on search button <br> 2. System prompts provider to enter keyword(s)<br> 3. Provider enters keywords<br> 4. System shows tasks with matching keyword(s) |
-| **Exceptions** | 4.1 System fails to return tasks <br> 4.2 Their are no Tasks that match the keyword(s)| 
-| **Includes**|  |
+| **Goal** | Search task given keywords |
+| **Trigger** | Provider chooses the search option in tasks |
+| **PreCondition** | Owner searches keywords that exist in at least one task  |
+| **PostCondition**| System displays tasks based on the search query |
+| **Flow** | 1. Provider chooses the search option in the task view <br> 2. System prompts provider for keywords <br> 3. Provider enters keywords <br> 4. System searches task description for all keywords |
+| **Exceptions** | 4.1 No tasks were found <br> 4.2 System informs provider that no tasks match keywords  | 
+| **Includes**| |
 | **Extends** | |
 | **Related Artifacts** | |
 
@@ -188,13 +188,13 @@ As a task provider, I want search results to show each task with its task reques
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | Provider |
-| **Goal** |  |
-| **Trigger** |  |
-| **PreCondition** |   |
-| **PostCondition**|  |
-| **Flow** |   |
-| **Exceptions** |   | 
-| **Includes**|  |
+| **Goal** | Display tasks with its task requester username, title, status, and lowest bid |
+| **Trigger** | Provider sends a search request  |
+| **PreCondition** | Search matches a task |
+| **PostCondition**| On success, system displays tasks with requester username, title, status, and lowest bid |
+| **Flow** | 1. Provider searches for a task <br> 2. System displays tasks with task requester username, title, status, lowest bid so far |
+| **Exceptions** | 2.1 No tasks were found | 
+| **Includes**| Search Tasks |
 | **Extends** | |
 | **Related Artifacts** | |
 
@@ -204,16 +204,16 @@ As a task provider, I want search results to show each task with its task reques
 ---
 US 05.01.01
 As a task provider, I want to make a bid on a given task with status: requested or bidded, using a monetary amount.
-##### Use Case 12: 
+##### Use Case 12: Bid on task
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | Provider |
-| **Goal** |  |
-| **Trigger** |  |
-| **PreCondition** |   |
-| **PostCondition**|  |
-| **Flow** |   |
-| **Exceptions** |   | 
+| **Goal** | Make a bid on a task |
+| **Trigger** | Provider chooses to place a bid on task |
+| **PreCondition** | Provider wants to bid on task with status bidded or requested |
+| **PostCondition**| Provider places bid on task  |
+| **Flow** | 1. Provider chooses to place a bid on a task <br> 2. System prompts provider to enter monetary amount <br> 3. Provider enter monetary amount <br> 4. System places bid on task  |
+| **Exceptions** | 3.1 Provider doesn't provide a valid monetary value <br> 3.2 System notifies provider that input was incorrect  | 
 | **Includes**|  |
 | **Extends** | |
 | **Related Artifacts** | |
