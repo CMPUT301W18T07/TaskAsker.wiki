@@ -293,12 +293,12 @@ As a task requester, I want to accept a bid on one of my tasks, setting its stat
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | Requester |
-| **Goal** |  |
-| **Trigger** |  |
-| **PreCondition** |   |
-| **PostCondition**|  |
-| **Flow** |   |
-| **Exceptions** |   | 
+| **Goal** | Accepting bid on a task, and changing the its status to assigned while clearing all other bids |
+| **Trigger** | Accepting a bid |
+| **PreCondition** | There are bids on the task; There is a pre-existing tast |
+| **PostCondition**| There is an assigned bid on the task, and all other tasks are deleted |
+| **Flow** | 1. Requester clicks on task <br> 2.Requester accepts bid <br> 3. System sets bids status to assigned <br> 4. System deletes all other bids on task <br> 5. System displays only bid with status set to assigned |
+| **Exceptions** |  | 
 | **Includes**|  |
 | **Extends** | |
 | **Related Artifacts** | |
