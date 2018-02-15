@@ -229,7 +229,7 @@ As a task provider, I want to view a list of tasks that I have bidded on, each w
 | **Trigger** | Provider requests to view tasks |
 | **PreCondition** | Provider has bid on a task |
 | **PostCondition**| Provider has a list view of tasks |
-| **Flow** | 1. Provider requests to view tasks <br> 2. System request to database to view task information <br> 3. System displays list of tasks |
+| **Flow** | 1. Provider requests to view tasks <br> 2. System pulls to database to view task information <br> 3. System displays list of tasks |
 | **Exceptions** | 2.1 System cannot connect to database. <br> 3.1 There are no tasks to display. | 
 | **Includes**|  |
 | **Extends** | |
@@ -263,7 +263,7 @@ As a task requester, I want to view a list of my tasks with status bidded, each 
 | **Trigger** | Requester requests to view tasks |
 | **PreCondition** | Requester has tasks |
 | **PostCondition**| Requester has a list view of tasks |
-| **Flow** | 1. Requester logs into app<br> 2. Requester requests tasks with bids <br> 3. System requests tasks with bids from database <br> 4. System displays tasks with bids |
+| **Flow** | 1. Requester logs into app<br> 2. Requester requests tasks with bids <br> 3. System pulls tasks with bids from database <br> 4. System displays tasks with bids |
 | **Exceptions** | 3.1 System cannot connect to database<br> 4.1 There are not tasks with bids | 
 | **Includes**|  |
 | **Extends** | |
@@ -280,7 +280,7 @@ As a task requester, I want to view the bids on one of my tasks.
 | **Trigger** | Requester Clicks on task |
 | **PreCondition** | Requester has created a task |
 | **PostCondition**| Requester now views his task |
-| **Flow** | 1. Requester clicks on Task <br> 2. System requests list of bids of the task from database <br> 3. System displays bids |
+| **Flow** | 1. Requester clicks on Task <br> 2. System pulls list of bids of the task from database <br> 3. System displays bids |
 | **Exceptions** | 2.1 System can't connect to database <br> 3.1 Task has no bids   | 
 | **Includes**|  |
 | **Extends** | |
@@ -334,7 +334,7 @@ As a task provider, I want to view a list of tasks I am assigned, each task with
 | **Trigger** | Provider requests assigned tasks |
 | **PreCondition** | Provider has been assigned a task |
 | **PostCondition**| Provider views a list of tasks they've been assigned |
-| **Flow** | 1. Provider requests task that they have been assigned <br> 2. System request those tasks from database <br> 3. System displays list of tasks |
+| **Flow** | 1. Provider requests task that they have been assigned <br> 2. System pulls those tasks from database <br> 3. System displays list of tasks |
 | **Exceptions** | 2.1 System can't connect to database <br> 3.1 There are no tasks to display | 
 | **Includes**|  |
 | **Extends** | |
@@ -347,12 +347,12 @@ As a task requester, I want to view a list of my tasks with status: assigned, ea
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | Requester, Provider | <!-- Included Provider because we need to know their information -->
-| **Goal** |  |
-| **Trigger** |  |
-| **PreCondition** |   |
-| **PostCondition**|  |
-| **Flow** |   |
-| **Exceptions** |   | 
+| **Goal** | Requester views a list of tasks that have been assigned to a Provider, and each task has the providers username, as well as its title, status and accepted bid |
+| **Trigger** | Requester searches for task with status: assigned |
+| **PreCondition** | Requester has tasks that have been assigned to provider |
+| **PostCondition**| Requester has a list view of tasks that have been assigned |
+| **Flow** | 1. Requester searches for tasks that have been assigned <br> 2. System pulls tasks that have been assigned to database <br> 3. System displays requested tasks  |
+| **Exceptions** | 2.1 System cannot connect to database <br> 3.1 There are no tasks to display | 
 | **Includes**|  |
 | **Extends** | |
 | **Related Artifacts** | |
