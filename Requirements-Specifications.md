@@ -74,7 +74,7 @@ As a task requester or provider, I want to view all the details for a given task
 ##### Use Case 5: View All Details of Task  
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** | Requester, Provider |
+| **Participating Actors** | User |
 | **Goal** |  |
 | **Trigger** |  |
 | **PreCondition** |   |
@@ -90,7 +90,7 @@ As a task requester or provider, I want a task to have a status to be one of: re
 ##### Use Case 6: Task Status as; requested, bidded, assigned, or done  
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** | Requester, Provider |
+| **Participating Actors** | User |
 | **Goal** |  |
 | **Trigger** |  |
 | **PreCondition** |   |
@@ -111,7 +111,7 @@ As a user, I want a profile with a unique username and my contact information.
 ##### Use Case 7:   Unique Profile for User
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** | Requester, Provider |
+| **Participating Actors** | user |
 | **Goal** |  |
 | **Trigger** |  |
 | **PreCondition** |   |
@@ -128,7 +128,7 @@ As a user, I want to edit the contact information in my profile.
 ##### Use Case 8:  Edit Contact Information
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** | Requester, Provider |
+| **Participating Actors** | User |
 | **Goal** |  |
 | **Trigger** |  |
 | **PreCondition** |   |
@@ -145,7 +145,7 @@ As a user, I want to, whenever a username is shown, be able to retrieve and see 
 ##### Use Case 9: Retrieve User Information
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** | Requester, Provider |
+| **Participating Actors** | User |
 | **Goal** |  |
 | **Trigger** |  |
 | **PreCondition** |   |
