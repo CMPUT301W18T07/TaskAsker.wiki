@@ -259,12 +259,12 @@ As a task requester, I want to view a list of my tasks with status bidded, each 
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | Requester |
-| **Goal** |  |
-| **Trigger** |  |
-| **PreCondition** |   |
-| **PostCondition**|  |
-| **Flow** |   |
-| **Exceptions** |   | 
+| **Goal** | Requester views a list of tasks that have bids on them |
+| **Trigger** | Requester requests to view tasks |
+| **PreCondition** | Requester has tasks |
+| **PostCondition**| Requester has a list view of tasks |
+| **Flow** | 1. Requester logs into app<br> 2. Requester requests tasks with bids <br> 3. System requests tasks with bids from database <br> 4. System displays tasks with bids |
+| **Exceptions** | 3.1 System cannot connect to database<br> 4.1 There are not tasks with bids | 
 | **Includes**|  |
 | **Extends** | |
 | **Related Artifacts** | |
