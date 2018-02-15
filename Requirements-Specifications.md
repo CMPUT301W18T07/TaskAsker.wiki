@@ -241,13 +241,13 @@ As a task requester, I want to be notified of a bid on my tasks.
 ##### Use Case 14:  
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** | Requester |
-| **Goal** |  |
-| **Trigger** |  |
-| **PreCondition** |   |
-| **PostCondition**|  |
-| **Flow** |   |
-| **Exceptions** |   | 
+| **Participating Actors** | Requester, Provider |  <!-- We need provider to bid on task -->
+| **Goal** | Notified of bids on Requester's tasks |
+| **Trigger** | A Provider has bid on a Requester's task |
+| **PreCondition** | 1. A Requester has created a task |
+| **PostCondition**| 1. Requester has been notified of bid <br>|
+| **Flow** | 1. Provider bids on task <br> 2. System register task <br> 3. System notifies Requester of bid |
+| **Exceptions** | 1.1 Task does not exist <!-- possibly due to deletion by Requester --> <br> 2.1 System fails to register bid | 
 | **Includes**|  |
 | **Extends** | |
 | **Related Artifacts** | |
