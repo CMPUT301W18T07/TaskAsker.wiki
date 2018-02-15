@@ -1,4 +1,4 @@
-Task Basics
+### Task Basics
 
 US 01.01.01
 As a task requester, I want to add a task to my tasks, each denoted with a title, brief description, and initial status: requested.
@@ -22,17 +22,19 @@ As a task requester, I want to view a list of my tasks, with their titles and st
 ##### Use Case 2: View List of Tasks  
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** | Requestor |
+| **Participating Actors** | Requester |
 | **Goal** | View a list of my tasks |
-| **Trigger** | Requester has tasks |
-| **PreCondition** |   |
-| **PostCondition**|  |
-| **Flow** |   |
-| **Exceptions** |   | 
+| **Trigger** | Requester has tasks they want to view |
+| **PreCondition** |  Requester has tasks |
+| **PostCondition**| On success, task list is displayed for the requester |
+| **Flow** | 1. Requester Opens app 
+2. Requester requests information from system 
+3. System requests information from external database 
+4. System displays list of tasks  |
+| **Exceptions** | 4.1 If Requester has no tasks, nothing is displayed | 
 | **Includes**|  |
 | **Extends** | |
 | **Related Artifacts** | |
-
 
 US 01.03.01
 As a task requester, I want to edit the details for any one of my tasks.
@@ -40,12 +42,18 @@ As a task requester, I want to edit the details for any one of my tasks.
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | Requester |
-| **Goal** |  |
-| **Trigger** |  |
-| **PreCondition** |   |
-| **PostCondition**|  |
-| **Flow** |   |
-| **Exceptions** |   | 
+| **Goal** | Edit details of task |
+| **Trigger** | Requester wants to edit task information |
+| **PreCondition** | Requester has at least one task  |
+| **PostCondition**| Task details are updated |
+| **Flow** | 1. Requester selects an task to edit 
+2. System prompts Requester to edit existing task 
+3. Requester inputs new information 
+4. System edits and displays new task info  |
+| **Exceptions** | 2.1 Requester cancels edit
+2.2 System closes prompt and does not edit task 
+4.1 System fails to save new task 
+4.2 System restores previous task  | 
 | **Includes**|  |
 | **Extends** | |
 | **Related Artifacts** | |
@@ -57,12 +65,15 @@ As a task requester, I want to delete a task of mine.
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | Requester |
-| **Goal** |  |
-| **Trigger** |  |
-| **PreCondition** |   |
-| **PostCondition**|  |
-| **Flow** |   |
-| **Exceptions** |   | 
+| **Goal** | Delete a task |
+| **Trigger** | Requester chooses to delete task |
+| **PreCondition** | Requester has a task to delete  |
+| **PostCondition**| On success, task is removed |
+| **Flow** | 1. Requester chooses delete option on task 
+2. System asks Requester to confirm 
+3. Requester confirms or cancels 
+4. System deletes task  |
+| **Exceptions** | 4.1 System fails to delete task  | 
 | **Includes**|  |
 | **Extends** | |
 | **Related Artifacts** | |
