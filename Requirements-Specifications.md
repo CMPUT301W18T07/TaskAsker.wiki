@@ -176,7 +176,7 @@ As a task provider, I want to specify a set of keywords, and search for all task
 | **PreCondition** | Owner searches keywords that exist in at least one task  |
 | **PostCondition**| System displays tasks based on the search query |
 | **Flow** | 1. Provider chooses the search option in the task view <br> 2. System prompts provider for keywords <br> 3. Provider enters keywords <br> 4. System searches task description for all keywords |
-| **Exceptions** | 4.1 No tasks were found <br> 4.2 System informs provider that no tasks match keywords  | 
+| **Exceptions** | 4.1 No tasks were found <br> 4.2 No keyword(s) have a matching Task  | 
 | **Includes**| |
 | **Extends** | |
 | **Related Artifacts** | |
