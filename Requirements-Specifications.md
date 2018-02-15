@@ -420,35 +420,35 @@ As a task requester, I want to add or edit tasks while off the network, and have
 ---
 US 09.01.01
 As a task requester, I want to optionally attach one or more photographs as further viewable details to a task of mine.
-##### Use Case 24:  
+##### Use Case 24: Attach photos
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | Requester |
-| **Goal** |  |
-| **Trigger** |  |
-| **PreCondition** |   |
-| **PostCondition**|  |
-| **Flow** |   |
-| **Exceptions** |   | 
+| **Goal** | Attach photos to task |
+| **Trigger** | Requester indicates when creating task they want to attach photos|
+| **PreCondition** | Requester has photo to add to task |
+| **PostCondition**| Task is created with photos attached to it |
+| **Flow** | 1.Requester indicates they would like to attach a photo <br> 2. System prompts user to upload a photo <br> 3. Requester chooses photos from a file <br> 4.System attaches photo to the task |
+| **Exceptions** | 4.1 Photo exceeds max size limit <br> 4.2 System displays error <br> System prompts user to enter attach a different photo <br> 4.4 Requester responds | 
 | **Includes**|  |
-| **Extends** | |
+| **Extends** | Add task |
 | **Related Artifacts** | |
 
 ---
 US 09.02.01
 As a task requester or provider, I want to view any attached photograph for a task.
-##### Use Case 25:  
+##### Use Case 25: View attached photo
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | User |
-| **Goal** |  |
-| **Trigger** |  |
-| **PreCondition** |   |
-| **PostCondition**|  |
-| **Flow** |   |
-| **Exceptions** |   | 
-| **Includes**|  |
-| **Extends** | |
+| **Goal** | View photos in a task |
+| **Trigger** | User indicates they want to view photos in task |
+| **PreCondition** | Task has attached photos |
+| **PostCondition**| System displays photo(s) to the user |
+| **Flow** | 1. User selects photos in the task <br> 2. System displays photos |
+| **Exceptions** | 2.1 There are no photos attached to the task <br> 2.2 System displays error that no photo exists | 
+| **Includes**| |
+| **Extends** | View details of task |
 | **Related Artifacts** | |
 
 ---
@@ -457,15 +457,15 @@ As a sys admin, I want each photograph to be under 65536 bytes in size.
 ##### Use Case 26:  
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** |  |
-| **Goal** |  |
-| **Trigger** |  |
-| **PreCondition** |   |
-| **PostCondition**|  |
-| **Flow** |   |
-| **Exceptions** |   | 
-| **Includes**|  |
-| **Extends** | |
+| **Participating Actors** | System Admin, User |
+| **Goal** | Photos are restricted to max 65536 bytes |
+| **Trigger** | User wants to attach a photo into a task |
+| **PreCondition** | System only allows photos of size less than 65536 bytes |
+| **PostCondition**| The photo will be restricted to 65536 bytes |
+| **Flow** | 1. User wants to attach a photo <br> 2. System verifies size of photo is less than 65536 bytes |
+| **Exceptions** | 2.1 System cannot detect photo size <br> 2.2 System displays error | 
+| **Includes**| Attach Photos |
+| **Extends** |  |
 | **Related Artifacts** | |
 
 ---
