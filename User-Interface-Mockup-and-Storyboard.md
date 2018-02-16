@@ -1,1 +1,1 @@
---
+A copy of the storyboard can be found in the /doc folder of this github page, [here](https://github.com/CMPUT301W18T07/TaskAsker/blob/master/doc/StoryBoard.pdf).
