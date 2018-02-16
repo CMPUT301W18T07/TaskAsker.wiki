@@ -363,16 +363,16 @@ As a task requester, I want to view a list of my tasks with status: assigned, ea
 ---
 US 07.01.01
 As a task requester, I want to set a task with status: assigned to have status: done, when it is completed.
-##### Use Case 21:  
+##### Use Case 21:  Set task status to done
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | Requester |
-| **Goal** |  |
-| **Trigger** |  |
-| **PreCondition** |   |
-| **PostCondition**|  |
-| **Flow** |   |
-| **Exceptions** |   | 
+| **Goal** | Set task status to done |
+| **Trigger** | Requester chooses to change task status |
+| **PreCondition** | Task has been completed |
+| **PostCondition**| Task status is set to done |
+| **Flow** | 1. Requester chooses to set task status <br> 2. System prompts for task status <br> 3. Requester inputs task staus <br> 4. System changes task status |
+| **Exceptions** |  3.1 Requester inputs invalid status <br> 3.2 System displays error | 
 | **Includes**|  |
 | **Extends** | |
 | **Related Artifacts** | |
@@ -380,12 +380,12 @@ As a task requester, I want to set a task with status: assigned to have status: 
 ---
 US 07.02.01
 As a task requester, I want to set a task with status: assigned to have status: requested, when it is not completed.
-##### Use Case 22:  
+##### Use Case 22: Set task status to requested
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | Requester |
-| **Goal** |  |
-| **Trigger** |  |
+| **Goal** | Set task status to requested when its not completed |
+| **Trigger** | Make a task |
 | **PreCondition** |   |
 | **PostCondition**|  |
 | **Flow** |   |
