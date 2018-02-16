@@ -522,6 +522,6 @@ As a task provider, I want to see a map of all tasks (that have locations), with
 | **Extends** | Search for tasks |
 | **Related Artifacts** | |
 
-
+---
 ### "Wow" Factor
-* Having a rating system for once a task has been completed, the requester can rate the provider. This rating would then be visible in the users profile.
+* Having a rating system for once a task has been completed, the requester can rate the provider. This rating would then be visible in the users profile as an average of all the ratings received.
