@@ -17,7 +17,7 @@ The team consists of:
 Project Part 2
 * [Requirements Specification](https://github.com/CMPUT301W18T07/TaskAsker/wiki/Requirements-Specifications)
 * [User Interface Mockup and Storyboard](https://github.com/CMPUT301W18T07/TaskAsker/wiki/User-Interface-Mockup-and-Storyboard)
-* [Release Planning](https://github.com/CMPUT301W18T07/TaskAsker/wiki/Release-Planning)
+* [Release Planning](https://docs.google.com/spreadsheets/d/1O98MgfVW5huKR6T063Mus_PVrJDwdhuaTlOucwVwaAM/edit?usp=sharing)
 * [Glossary and Information Sources](https://github.com/CMPUT301W18T07/TaskAsker/wiki/Glossary-and-Information-Sources)
 
 Project Part 3
