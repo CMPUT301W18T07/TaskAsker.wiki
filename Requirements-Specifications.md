@@ -215,7 +215,7 @@ As a task provider, I want to make a bid on a given task with status: requested 
 | **Flow** | 1. Provider chooses to place a bid on a task <br> 2. System prompts provider to enter monetary amount <br> 3. Provider enter monetary amount <br> 4. System places bid on task  |
 | **Exceptions** | 3.1 Provider doesn't provide a valid monetary value <br> 3.2 System notifies provider that input was incorrect  | 
 | **Includes**|  |
-| **Extends** | |
+| **Extends** | Task Status as; requested, bidded, assigned, or done |
 | **Related Artifacts** | |
 
 ---
@@ -232,7 +232,7 @@ As a task provider, I want to view a list of tasks that I have bidded on, each w
 | **Flow** | 1. Provider requests to view tasks <br> 2. System pulls to database to view task information <br> 3. System displays list of tasks |
 | **Exceptions** | 2.1 System cannot connect to database. <br> 3.1 There are no tasks to display. | 
 | **Includes**|  |
-| **Extends** | |
+| **Extends** | View All Details of Task |
 | **Related Artifacts** | |
 
 ---
@@ -266,7 +266,7 @@ As a task requester, I want to view a list of my tasks with status bidded, each 
 | **Flow** | 1. Requester logs into app<br> 2. Requester requests tasks with bids <br> 3. System pulls tasks with bids from database <br> 4. System displays tasks with bids |
 | **Exceptions** | 3.1 System cannot connect to database<br> 4.1 There are not tasks with bids | 
 | **Includes**|  |
-| **Extends** | |
+| **Extends** | View All Details of Task |
 | **Related Artifacts** | |
 
 ---
@@ -283,7 +283,7 @@ As a task requester, I want to view the bids on one of my tasks.
 | **Flow** | 1. Requester clicks on Task <br> 2. System pulls list of bids of the task from database <br> 3. System displays bids |
 | **Exceptions** | 2.1 System can't connect to database <br> 3.1 Task has no bids   | 
 | **Includes**|  |
-| **Extends** | |
+| **Extends** | View All Details of Task |
 | **Related Artifacts** | |
 
 ---
@@ -301,7 +301,7 @@ As a task requester, I want to accept a bid on one of my tasks, setting its stat
 | **Exceptions** |  | 
 | **Includes**|  |
 | **Extends** | |
-| **Related Artifacts** | |
+| **Related Artifacts** | Task Status as; requested, bidded, assigned, or done |
 
 ---
 US 05.07.01
@@ -318,7 +318,7 @@ As a task requester, I want to decline a bid on one of my tasks.
 | **Exceptions** | 3.1 System cannot find Provider account | 
 | **Includes**|  |
 | **Extends** | |
-| **Related Artifacts** | |
+| **Related Artifacts** | Task Status as; requested, bidded, assigned, or done |
 
 ---
 ### Task Assigned
@@ -337,7 +337,7 @@ As a task provider, I want to view a list of tasks I am assigned, each task with
 | **Flow** | 1. Provider requests task that they have been assigned <br> 2. System pulls those tasks from database <br> 3. System displays list of tasks |
 | **Exceptions** | 2.1 System can't connect to database <br> 3.1 There are no tasks to display | 
 | **Includes**|  |
-| **Extends** | |
+| **Extends** | View List of Tasks |
 | **Related Artifacts** | |
 
 ---
@@ -354,7 +354,7 @@ As a task requester, I want to view a list of my tasks with status: assigned, ea
 | **Flow** | 1. Requester searches for tasks that have been assigned <br> 2. System pulls tasks that have been assigned to database <br> 3. System displays requested tasks  |
 | **Exceptions** | 2.1 System cannot connect to database <br> 3.1 There are no tasks to display | 
 | **Includes**|  |
-| **Extends** | |
+| **Extends** | View List of Tasks |
 | **Related Artifacts** | |
 
 ---
@@ -371,10 +371,10 @@ As a task requester, I want to set a task with status: assigned to have status: 
 | **Trigger** | Requester chooses to change task status |
 | **PreCondition** | Task has been completed |
 | **PostCondition**| Task status is set to done |
-| **Flow** | 1. Requester chooses to set task status <br> 2. System prompts for task status <br> 3. Requester inputs task staus <br> 4. System changes task status |
+| **Flow** | 1. Requester chooses to set task status <br> 2. System prompts for task status <br> 3. Requester inputs task status <br> 4. System changes task status |
 | **Exceptions** |  3.1 Requester inputs invalid status <br> 3.2 System displays error | 
 | **Includes**|  |
-| **Extends** | |
+| **Extends** | Edit Details of Task |
 | **Related Artifacts** | |
 
 ---
@@ -385,11 +385,11 @@ As a task requester, I want to set a task with status: assigned to have status: 
 |---|---|  
 | **Participating Actors** | Requester |
 | **Goal** | Set task status to requested when its not completed |
-| **Trigger** | Make a task |
-| **PreCondition** |   |
-| **PostCondition**|  |
-| **Flow** |   |
-| **Exceptions** |   | 
+| **Trigger** | Requester chooses to change task status  |
+| **PreCondition** | A task with bids on it |
+| **PostCondition**| A task that is in the process of being completed |
+| **Flow** | 1. Requester chooses to change tasks status <br> 2. System prompts user to enter status <br> 3. Requester inputs <br> 4. System changes tasks status   |
+| **Exceptions** | 3.1 Requester inputs invalid status <br> 3.2 System displays error | 
 | **Includes**|  |
 | **Extends** | |
 | **Related Artifacts** | |
@@ -404,13 +404,13 @@ As a task requester, I want to add or edit tasks while off the network, and have
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | Requester |
-| **Goal** |  |
-| **Trigger** |  |
-| **PreCondition** |   |
-| **PostCondition**|  |
-| **Flow** |   |
-| **Exceptions** |   | 
-| **Includes**|  |
+| **Goal** | Adding or editing tasks while off network, and have it sync once connected |
+| **Trigger** | Requester chooses to add or edit a task while off the network |
+| **PreCondition** | System is off network |
+| **PostCondition**| A task is edited or added once connectivity is re-established |
+| **Flow** | 1. System is off network <br> 2. Requester chooses to add or edit task <br> 3. System saves requesters actions <br> 4. System connectivity is re-established <br> 5. System uploads new information to database |
+| **Exceptions** | 2.1 System tries connecting online <br> 3.1 Information is not saved <br> 5.1 System fails to upload new information | 
+| **Includes**| Add Task, Edit Details of Task, Delete Task |
 | **Extends** | |
 | **Related Artifacts** | |
 
