@@ -3,6 +3,12 @@
 US 01.01.01
 As a task requester, I want to add a task to my tasks, each denoted with a title, brief description, and initial status: requested.
 
+US 01.01.02 (added 2018-02-14)
+As a task requester, I want the maximum length of the task title to be at least 30 characters.
+
+US 01.01.03 (added 2018-02-14)
+As a task requester, I want the maximum length of the task description to be at least 300 characters.
+
 US 01.02.01
 As a task requester, I want to view a list of my tasks, with their titles and statuses.
 
