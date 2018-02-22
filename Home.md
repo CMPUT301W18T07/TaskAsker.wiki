@@ -21,7 +21,7 @@ Project Part 2
 * [Glossary and Information Sources](https://github.com/CMPUT301W18T07/TaskAsker/wiki/Glossary-and-Information-Sources)
 
 Project Part 3
-*
+* [Object Oriented Analysis and Design](https://github.com/CMPUT301W18T07/TaskAsker/wiki/Object-Orientated-Analysis-and-Design)
  
 Project Part 4
 *
