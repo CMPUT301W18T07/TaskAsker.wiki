@@ -24,7 +24,7 @@ Project Part 3
 * [Object Oriented Analysis and Design](https://github.com/CMPUT301W18T07/TaskAsker/wiki/Object-Orientated-Analysis-and-Design)
  
 Project Part 4
-*
+* [Reuse Statement](https://github.com/CMPUT301W18T07/TaskAsker/wiki/Reuse-Statement)
  
 Project Part 5
 * 
