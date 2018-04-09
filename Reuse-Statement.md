@@ -14,6 +14,7 @@ Below is a list of works, websites, tutorials, etc. that were referenced during 
 * https://developer.android.com/guide/topics/ui/controls/spinner.html
 * https://stackoverflow.com/questions/5373431/removing-certain-characters-from-a-string
 * https://android.jlelse.eu/the-basics-of-android-espresso-testing-activities-fragments-7a8bfbc16dc5
+* https://stackoverflow.com/questions/28061300/espresso-click-a-single-list-view-item
 
 ### Promotional video B-roll footage and music - _All material utilized under CC0 license_
 * https://www.pexels.com/photo/adorable-animal-breed-canine-356378/
