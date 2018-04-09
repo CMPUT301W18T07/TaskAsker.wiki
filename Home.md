@@ -43,4 +43,4 @@ _Note: We did not receive e-mailed feedback from the TA for the previous part. T
 * [Object Oriented Design](https://github.com/CMPUT301W18T07/TaskAsker/wiki/Object-Orientated-Analysis-and-Design)
 * [Release Planning](https://docs.google.com/spreadsheets/d/1O98MgfVW5huKR6T063Mus_PVrJDwdhuaTlOucwVwaAM/edit?usp=sharing)
 * [User Story Form](https://github.com/CMPUT301W18T07/TaskAsker/wiki/User-Story-Form)
-* [Video](https://youtu.be/R_3tyLJq044)
+* [Video](https://www.youtube.com/watch?v=AdRw-js8zbo)
