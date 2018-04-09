@@ -10,9 +10,8 @@ The team consists of:
 
 # Promotional Video
 [Click here](https://www.youtube.com/watch?v=AdRw-js8zbo) to view the promotional video for TaskAsker on YouTube.
-
 # Reference Documentation
-* [User Story Form](https://github.com/CMPUT301W18T07/TaskAsker/wiki/User-Story-Form)
+[User Story Form](https://github.com/CMPUT301W18T07/TaskAsker/wiki/User-Story-Form)
 # Meeting Minutes
 [Doc of Meeting Minutes](https://docs.google.com/document/d/136uTdSuqMzQepP8yvuSV5TpsORIptST01tak53lMfbI/edit?usp=sharing)
 
