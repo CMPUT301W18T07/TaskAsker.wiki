@@ -8,6 +8,8 @@ The team consists of:
 * Thomas Mackay (tsmackay)
 * Tyler Strembitsky (strembit)
 
+# Promotional Video
+[Click here](https://www.youtube.com/watch?v=AdRw-js8zbo) to view the promotional video for TaskAsker on YouTube.
 
 # Reference Documentation
 * [User Story Form](https://github.com/CMPUT301W18T07/TaskAsker/wiki/User-Story-Form)
