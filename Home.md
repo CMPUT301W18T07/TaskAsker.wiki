@@ -32,4 +32,12 @@ Project Part 4
 * [User Story Form](https://github.com/CMPUT301W18T07/TaskAsker/wiki/User-Story-Form)
 
 Project Part 5
-* TBD
+* [Reuse Statement](https://github.com/CMPUT301W18T07/TaskAsker/wiki/Reuse-Statement)
+* [Code Base of Prototype](https://github.com/CMPUT301W18T07/TaskAsker/tree/master/app/src/main/java/com/cmput301w18t07/taskasker)
+* [Code Documentation]
+* [Test Cases]
+* [Requirement Specification]
+* [Object Oriented Design](https://github.com/CMPUT301W18T07/TaskAsker/wiki/Object-Orientated-Analysis-and-Design)
+* [Release Planning](https://docs.google.com/spreadsheets/d/1O98MgfVW5huKR6T063Mus_PVrJDwdhuaTlOucwVwaAM/edit?usp=sharing)
+* [User Story Form](https://github.com/CMPUT301W18T07/TaskAsker/wiki/User-Story-Form)
+* [Video]
