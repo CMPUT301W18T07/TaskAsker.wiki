@@ -16,23 +16,23 @@ The team consists of:
 [Doc of Meeting Minutes](https://docs.google.com/document/d/136uTdSuqMzQepP8yvuSV5TpsORIptST01tak53lMfbI/edit?usp=sharing)
 
 # Project Deliverables
-Project Part 2
+### Project Part 2
 * [Requirements Specification](https://github.com/CMPUT301W18T07/TaskAsker/wiki/Requirements-Specifications)
 * [User Interface Mockup and Storyboard](https://github.com/CMPUT301W18T07/TaskAsker/wiki/User-Interface-Mockup-and-Storyboard)
 * [Release Planning](https://docs.google.com/spreadsheets/d/1O98MgfVW5huKR6T063Mus_PVrJDwdhuaTlOucwVwaAM/edit?usp=sharing)
 * [Glossary and Information Sources](https://github.com/CMPUT301W18T07/TaskAsker/wiki/Glossary-and-Information-Sources)
 
-Project Part 3
+### Project Part 3
 * [Object Oriented Analysis and Design](https://github.com/CMPUT301W18T07/TaskAsker/wiki/Object-Orientated-Analysis-and-Design)
  
-Project Part 4
+### Project Part 4
 * [Reuse Statement](https://github.com/CMPUT301W18T07/TaskAsker/wiki/Reuse-Statement)
 * [Code Base of Prototype](https://github.com/CMPUT301W18T07/TaskAsker/tree/master/app/src/main/java/com/cmput301w18t07/taskasker)
 * [Object Oriented Design](https://github.com/CMPUT301W18T07/TaskAsker/wiki/Object-Orientated-Analysis-and-Design)
 * [Release Planning](https://docs.google.com/spreadsheets/d/1O98MgfVW5huKR6T063Mus_PVrJDwdhuaTlOucwVwaAM/edit?usp=sharing)
 * [User Story Form](https://github.com/CMPUT301W18T07/TaskAsker/wiki/User-Story-Form)
 
-Project Part 5
+### Project Part 5
 
 _Note: We did not receive e-mailed feedback from the TA for the previous part. Therefore, we cannot address feedback._
 * [Reuse Statement](https://github.com/CMPUT301W18T07/TaskAsker/wiki/Reuse-Statement)
