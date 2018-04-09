@@ -34,4 +34,5 @@ Below is a list of works, websites, tutorials, etc. that were referenced during 
 * https://www.videezy.com/industry/2813-two-corporate-business-people-shake-hands
 * https://soundcloud.com/synthezx/corporate
 
-* https://www.pexels.com/photo/two-person-in-formal-attire-doing-shakehands-886465/ - _Login screen image utilized under CC0 License_
+### Login screen image
+* https://www.pexels.com/photo/two-person-in-formal-attire-doing-shakehands-886465/ - _Utilized under CC0 License_
